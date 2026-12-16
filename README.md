@@ -6,7 +6,9 @@ Journal de trading **automatique** pour Windows : il se remplit tout seul à par
 
 ## ⬇️ Télécharger
 
-**[Dernière version — Essai gratuit 1 mois](../../releases/latest)** → fichier `JournalTrading-Setup-1.5.0-Essai-1-mois.zip`
+**[Télécharger la version 1.5.0 — Essai gratuit 1 mois](https://github.com/jidey/journal-trading-download/raw/main/telechargement/JournalTrading-Setup-1.5.0-Essai-1-mois.zip)** (`.zip`, 3,4 Mo)
+
+SHA-256 : `96ed0027c5d451df691b0f667563ed0bad9a62e9b31ca2910c6721742908bda2`
 
 ## Installation
 
@@ -52,7 +54,7 @@ An **automatic** trading journal for Windows: it fills itself from MetaTrader 5 
 
 ## ⬇️ Download
 
-**[Latest version — 1-month free trial](../../releases/latest)** → file `JournalTrading-Setup-1.5.0-Essai-1-mois.zip`
+**[Download version 1.5.0 — 1-month free trial](https://github.com/jidey/journal-trading-download/raw/main/telechargement/JournalTrading-Setup-1.5.0-Essai-1-mois.zip)** (`.zip`, 3.4 MB)
 
 ## Setup
 
