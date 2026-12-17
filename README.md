@@ -6,13 +6,13 @@ Journal de trading **automatique** pour Windows : il se remplit tout seul à par
 
 ## ⬇️ Télécharger
 
-**[Télécharger la version 1.5.0 — Essai gratuit 1 mois](https://github.com/jidey/journal-trading-download/raw/main/telechargement/JournalTrading-Setup-1.5.0-Essai-1-mois.zip)** (`.zip`, 4,4 Mo)
+**[Télécharger la version 1.5.1 — Essai gratuit 1 mois](https://github.com/jidey/journal-trading-download/raw/main/telechargement/JournalTrading-Essai.zip)** (`.zip`, 4,1 Mo)
 
-SHA-256 : `f94e6177bd503985f2d65c901285727419035799664a34936281e06479f274ae`
+SHA-256 : `66245b9da34efa27728d998b487c60a8a80d73f546460e6ab42768454988b7fb`
 
 ## Installation
 
-1. Décompresse le `.zip`, puis lance `JournalTrading-Essai-1.5.0.exe`.
+1. Décompresse le `.zip`, puis lance `JournalTrading-Essai-1.5.1.exe`.
    Aucun droit administrateur n'est nécessaire.
 2. Windows peut afficher **« Windows a protégé votre ordinateur »** (l'installateur n'est pas encore signé) :
    clique sur **Informations complémentaires** puis **Exécuter quand même**.
@@ -55,11 +55,11 @@ An **automatic** trading journal for Windows: it fills itself from MetaTrader 5 
 
 ## ⬇️ Download
 
-**[Download version 1.5.0 — 1-month free trial](https://github.com/jidey/journal-trading-download/raw/main/telechargement/JournalTrading-Setup-1.5.0-Essai-1-mois.zip)** (`.zip`, 4.4 MB)
+**[Download version 1.5.1 — 1-month free trial](https://github.com/jidey/journal-trading-download/raw/main/telechargement/JournalTrading-Essai.zip)** (`.zip`, 4.1 MB)
 
 ## Setup
 
-1. Unzip, then run `JournalTrading-Essai-1.5.0.exe`. No administrator rights needed.
+1. Unzip, then run `JournalTrading-Essai-1.5.1.exe`. No administrator rights needed.
 2. If Windows shows **"Windows protected your PC"** (the installer is not signed yet), click **More info** then **Run anyway**.
 3. Choose your platform(s): **MetaTrader 5**, **MetaTrader 4** or both.
 4. The journal opens in your browser (`http://localhost:8050`). Sign in with `admin` / `admin`, then choose your own username and password. The 30-day trial starts automatically.
